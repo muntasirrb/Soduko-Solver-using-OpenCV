@@ -1,11 +1,11 @@
 print('Setting UP')
 import os
 os.environ['TF_CPP_MIN_LOG_LEVEL'] = '3'
-from utlis import *
-import sudukoSolver
+from utils import *
+import solver
 
 ########################################################################
-pathImage = "Resources/1.jpg"
+pathImage = "samples/1.jpg"
 heightImg = 450
 widthImg = 450
 model = intializePredectionModel()  # LOAD THE CNN MODEL
@@ -55,7 +55,7 @@ if biggest.size != 0:
     board = np.array_split(numbers,9)
     print(board)
     try:
-        sudukoSolver.solve(board)
+        solver.solve(board)
     except:
         pass
     print(board)
